@@ -1,0 +1,104 @@
+* {
+    color: white;
+    font-family: 'Raleway', sans-serif;
+    scroll-behavior: smooth;
+}
+body {
+    background-color:#141E30;
+    font-size: 18px;
+}
+h1 {
+    text-decoration: underline;
+}
+h2 {
+    text-decoration: underline;
+    font-weight: normal;
+}
+h3 {
+    text-decoration: underline;
+}
+h4 {
+    text-decoration: underline;
+}
+img {
+  overflow: scroll;
+  width: 365;
+  text-align: justify;
+  border: 1px;
+}
+a:link {
+    color: #D4AF37; /* Color for unvisited links */
+}
+a:visited {
+    color: purple; /* Color for visited links */
+}
+a:hover {
+    color: #DC143C; /* Color when hovered */
+}
+a:active {
+    color: green; /* Color when clicked */
+}
+table tr td {
+    text-align: center;
+    border: 1px solid white;
+}
+td {
+    border: 10px solid #141E30;
+}
+.noborder {
+    border: 0px solid #141E30;
+}
+.head {
+    font-weight: bold;
+    text-decoration: underline;
+    text-align: center;
+}
+nav {
+    display: flex;
+    gap: 20px;
+    padding: 15px;
+    background: #141E30;
+    font-size: 23px;
+    text-align: center;
+    justify-content: center;
+}
+.redge{
+    border-right: 1px solid white;
+}
+nav a {
+    color: #D4AF37 !important;
+    text-decoration: none;
+    border-left: 1px solid white;
+    padding: 20px;
+    padding-top:5px;
+    padding-bottom:0px;
+}
+.abssubtitle {
+    font-size:39px;
+    text-decoration: underline;
+    font-weight: bold;
+    text-align: center;
+}
+nav a:visited {
+    color:#D4AF37;
+}
+.devhidlink {
+    color:#141E30 !important;
+    opacity: 0;
+}
+.hl > li::marker{
+    content:"#  ";
+    font-weight: bold;
+}
+.hl > li{
+    text-decoration: underline;
+}
+.ql > li:nth-child(odd)::marker{
+    content:"प्र. ";
+}
+.ql > li{
+    text-decoration: underline;
+}
+.ql > li:nth-child(even)::marker{
+    content:"=> ";
+}
