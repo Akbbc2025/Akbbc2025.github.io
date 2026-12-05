@@ -95,9 +95,7 @@ nav a:visited {
 .ql > li:nth-child(odd)::marker{
     content:"प्र. ";
 }
-.ql > li{
-    text-decoration: underline;
-}
+
 .ql > li:nth-child(even)::marker{
-    content:"=> ";
+    content:"";
 }
