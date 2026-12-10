@@ -122,3 +122,8 @@ nav a:visited {
 .nm > li::marker{
     content:"";
 }
+
+.mark {
+    font-size: 20px;
+    font-weight: normal;
+}
